@@ -21,7 +21,7 @@
 // old:
 // email: `user_${ts}@autotest.com`, 
 // new:
-// email: `user_${ts}@coldmail.com`, 
+// email: `user_${ts}@kotamail.com`, 
 
 // To reflect the difference, I added " - Fork" to the script's name, bumped the version to 3.1.0.fork and added an author note.
 
@@ -752,7 +752,7 @@ const AudioHandler = (() => {
 
       const ts = Date.now(), rand = Math.random().toString(36).slice(2,7);
       const creds = {
-        email: `user_${ts}@coldmail.com`, //original domain was "@autotest.com"
+        email: `user_${ts}@kotamail.com`, //original domain was "@autotest.com"
         username: `user_${rand}`,
         password: Math.random().toString(36).slice(2,10) + '!'
       };
