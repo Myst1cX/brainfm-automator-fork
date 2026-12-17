@@ -752,7 +752,7 @@ const AudioHandler = (() => {
 
       const ts = Date.now(), rand = Math.random().toString(36).slice(2,7);
       const creds = {
-        email: `user_${ts}@testmail.com`, //original domain was "@autotest.com"
+        email: `user_${ts}@calimail.com`, //original domain was "@autotest.com"
         username: `user_${rand}`,
         password: Math.random().toString(36).slice(2,10) + '!'
       };
