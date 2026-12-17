@@ -13,8 +13,8 @@
 // @grant        GM_setValue
 // @run-at       document-idle
 // @namespace https://greasyfork.org/users/1597689
-// @downloadURL https://update.greasyfork.org/scripts/576368/Brainfm%20Automator.user.js
-// @updateURL https://update.greasyfork.org/scripts/576368/Brainfm%20Automator.meta.js
+// @downloadURL https://raw.githubusercontent.com/Myst1cX/brainfm-automator-fork/main/Brainfm Automator (Fork).user.js
+// @updateURL https://raw.githubusercontent.com/Myst1cX/brainfm-automator-fork/main/Brainfm Automator (Fork).user.js
 // ==/UserScript==
 
 // FORK VERSION CHANGES: Modified the automatic test account domain:
