@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Brain.fm Automator
+// @name         Brain.fm Automator - Fork
 // @description  Enhanced audio downloader + auto-signup for Brain.fm with ID3 metadata embedding
 // @author       Soul, Myst1cX (fork)
 // @version      3.1.0.fork
@@ -22,6 +22,8 @@
 // email: `user_${ts}@autotest.com`, 
 // new:
 // email: `user_${ts}@testmail.com`, 
+
+// To reflect the difference, I added " - Fork" to the script's name, bumped the version to 3.1.0.fork and added an author note.
 
 (function () {
   'use strict';
