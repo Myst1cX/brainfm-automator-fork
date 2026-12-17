@@ -17,7 +17,7 @@
 // @updateURL https://raw.githubusercontent.com/Myst1cX/brainfm-automator-fork/main/Brainfm Automator (Fork).user.js
 // ==/UserScript==
 
-// FORK VERSION CHANGES: Modified the automatic test account domain:
+// FORK VERSION CHANGES: Modified the test account's mail domain:
 // old:
 // email: `user_${ts}@autotest.com`, 
 // new:
