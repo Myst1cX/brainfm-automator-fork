@@ -21,7 +21,7 @@
 // old:
 // email: `user_${ts}@autotest.com`, 
 // new:
-// email: `user_${ts}@testmail.com`, 
+// email: `user_${ts}@calimail.com`, 
 
 // To reflect the difference, I added " - Fork" to the script's name, bumped the version to 3.1.0.fork and added an author note.
 
